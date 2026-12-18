@@ -1,21 +1,58 @@
 {
   "office": {
-    "name": "",
-    "ceo": "",
-    "position": "대표 공인중개사",
-    "phone": "",
-    "mobile": "",
-    "regNo": "",
-    "bizNo": "",
-    "address": "",
-    "kakao": "",
-    "slogan": "",
+    "name": "보우 공인중개사사무소",
+    "ceo": "김혜연",
+    "position": "공인중개사",
+    "phone": "02-2664-0033",
+    "mobile": "010-8664-4985",
+    "regNo": "92400000-01-03834",
+    "bizNo": "310-08-98969",
+    "address": "서울시 강서구 방화대로 47길 55 (방화3단지APT상가 102호)",
+    "kakao": "https://open.kakao.com/o/spl6rX1i",
+    "slogan": "BOWOO REAL ESTATE",
     "callMobile": true,
-    "logo": "",
-    "photo": ""
+    "logo": "딥레드 하우스와 다이아몬드 로고.png",
+    "photo": "KakaoTalk_20261218_094605281.png"
   },
-  "area": "",
-  "color": "#1f5fd1",
-  "regions": [],
-  "groups": []
+  "area": "강서구·방화·마곡",
+  "color": "#f2b705",
+  "regions": [
+    {
+      "code": "11500",
+      "name": "서울 강서구"
+    }
+  ],
+  "groups": [
+    {
+      "name": "강서구",
+      "code": "11500"
+    },
+    {
+      "name": "방화",
+      "code": "11500",
+      "dongs": [
+        "방화동"
+      ]
+    },
+    {
+      "name": "마곡",
+      "code": "11500",
+      "dongs": [
+        "마곡동"
+      ]
+    },
+    {
+      "name": "공항",
+      "code": "11500",
+      "dongs": [
+        "공항동"
+      ]
+    }
+  ],
+  "news": {
+    "extra": [
+      "방화5단지",
+      "마곡중앙하이츠"
+    ]
+  }
 }
